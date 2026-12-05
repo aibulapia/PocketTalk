@@ -48,3 +48,8 @@ npm run build
 Supabase Dashboard → Project Settings → API
 - Project URL
 - Publishable key
+
+## 51work.bid/pockettalk/ 빌드 (2026-12-05)
+- Node 버전은 `.nvmrc`(22), 라이브러리 버전은 `package-lock.json`으로 고정. 설치는 `npm ci`.
+- 51work.bid 서브 페이지용 빌드: `npx vite build --base=/pockettalk/`
+- `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `VITE_IMAGEKIT_PUBLIC_KEY` 중 하나라도 비어 있으면 빌드가 멈춥니다 (값 없이 빌드되면 서버에 연결되지 않는 앱이 나가기 때문).
